@@ -1,0 +1,30 @@
+Run options: -v --seed 63601
+
+# Running:
+
+RobotSimulatorTest#test_instructions_for_turning_left = 0.00 s = .
+RobotSimulatorTest#test_instruct_many_robots = 0.00 s = .
+RobotSimulatorTest#test_instruct_robot = 0.00 s = .
+RobotSimulatorTest#test_instructions_for_turning_right = 0.00 s = .
+RobotSimulatorTest#test_series_of_instructions = 0.00 s = .
+RobotSimulatorTest#test_instructions_for_advancing = 0.00 s = .
+RobotTurningTest#test_robot_coordinates = 0.00 s = .
+RobotTurningTest#test_turn_right_from_east = 0.00 s = .
+RobotTurningTest#test_turn_right_from_north = 0.00 s = .
+RobotTurningTest#test_robot_bearing = 0.00 s = .
+RobotTurningTest#test_advance_when_facing_north = 0.00 s = .
+RobotTurningTest#test_advance_when_facing_east = 0.00 s = .
+RobotTurningTest#test_turn_left_from_west = 0.00 s = .
+RobotTurningTest#test_other_robot_coordinates = 0.00 s = .
+RobotTurningTest#test_invalid_robot_bearing = 0.00 s = .
+RobotTurningTest#test_advance_when_facing_west = 0.00 s = .
+RobotTurningTest#test_turn_left_from_east = 0.00 s = .
+RobotTurningTest#test_turn_right_from_south = 0.00 s = .
+RobotTurningTest#test_turn_left_from_north = 0.00 s = .
+RobotTurningTest#test_advance_when_facing_south = 0.00 s = .
+RobotTurningTest#test_turn_right_from_west = 0.00 s = .
+RobotTurningTest#test_turn_left_from_south = 0.00 s = .
+
+Finished in 0.000540s, 40740.7116 runs/s, 57407.3663 assertions/s.
+
+22 runs, 31 assertions, 0 failures, 0 errors, 0 skips
